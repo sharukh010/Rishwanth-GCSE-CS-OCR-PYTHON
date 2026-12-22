@@ -36,7 +36,11 @@ ex: $how , 'hi
 ex: _name, Name, name 
 we mostly write variables starting with lowercase letter 
 """
+# variables are containers whoes content can be modified whenever you want 
 name = "Alex" # string 
 age = 18 # int
 height = 5.7 # float 
 is_male = True 
+
+APP_NAME = "google chrome"
+PIE = 3.14 
