@@ -1,0 +1,11 @@
+Write a program which store the the following and print it in the given format 
+
+sample input: 
+Friend-1: Alex 
+Friend-2: Bob 
+Friend-3: Charlie 
+
+sample output: 
+Alex met Bob at a Circus. 
+Bob took Alex to meet Charlie. 
+Alex, Bob and Charlie they all went to zoo.
