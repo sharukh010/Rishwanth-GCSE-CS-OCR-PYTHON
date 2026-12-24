@@ -1,0 +1,5 @@
+name = input("Name: ")
+age = int(input("Age: ")) 
+height = float(input("Height: "))
+print(f"Type of Age: {type(age)}")
+print(f"Type of Height: {type(height)}")

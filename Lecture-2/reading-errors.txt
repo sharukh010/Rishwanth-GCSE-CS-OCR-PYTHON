@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "e:\classes\Rishwanth GCSE CS\Python\Rishwanth-GCSE-CS-OCR-PYTHON\Lecture-2\type-casting.py", line 2, in <module>
+    age = int(input("Age: "))
+ValueError: invalid literal for int() with base 10: 'Alex'
+
+File -> in which file the error occured 
+        it also tells you line number 
+ValueError -> it means you gave wrong input / data type 
