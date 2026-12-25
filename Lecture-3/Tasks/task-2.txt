@@ -1,0 +1,14 @@
+Write a program which takes the playing hours of a kid 
+and based on that you should print the following 
+
+0-2: Good 
+2-4: You need to decrease the game time 
+>4: Bad 
+negative number: Invalid hours 
+
+sample input: 
+Enter your game hours: 33
+
+sample output: 
+Bad 
+
