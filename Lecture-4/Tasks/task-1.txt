@@ -1,0 +1,15 @@
+Write a program where store 5 different breakfasts as constants assign them numerical value from 1 to 5, 
+do the same thing with 5 lunch items and 5 dinner items 
+
+Genereate three random numbers between 1 to 5 
+1. is for breakfast 
+2. is for lunch 
+3. is for dinner 
+
+check this three numbers and print a menu which has break fast , lunch and dinner 
+
+sample output: 
+Today's Menu: 
+Breakfast: Oats 
+Lunch: Salad 
+Dinner: Noodles 
