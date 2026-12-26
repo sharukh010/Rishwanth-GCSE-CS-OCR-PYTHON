@@ -44,13 +44,13 @@ elif program_cn == ROCK:
     elif user_cn == SCISSORS: 
         print("Program WON!")
 elif program_cn == PAPER: 
-    if user_choice == ROCK: 
+    if user_cn == ROCK: 
         print("Program WON!")
-    elif user_choice == SCISSORS: 
+    elif user_cn == SCISSORS: 
         print("User WON!")
 elif program_cn == SCISSORS: 
-    if user_choice == PAPER: 
+    if user_cn == PAPER: 
         print("Program WON!")
-    elif user_choice == ROCK: 
+    elif user_cn == ROCK: 
         print("User WON!")
 
