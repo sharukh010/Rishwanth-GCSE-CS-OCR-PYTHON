@@ -1,0 +1,16 @@
+Text to morse code translator 
+every uncased english character has a unique morse code sequence that has .,-
+i.e, both e, E have same morse code translation 
+
+version-1: 
+create a program where user will enter a letter which can be an alphabet or number (single digit)
+you need to convert it into morse code 
+
+version-2: 
+use the version-1 logic and make it work on english sentences using a loop 
+
+hint: character.lower() -> this converts the text into lower case 
+ex: character = "E" 
+character.lower() -> 'e'
+'e'.upper() -> "E"  
+write the case either using capital letter or small letter 
