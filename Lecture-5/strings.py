@@ -25,3 +25,8 @@ phrase = "I love python."
 
 # 9th character from the last 
 # print(phrase[-9])
+
+# range(length) -> 0 to length-1 
+length = len(phrase)
+for index in range(length):
+    print(phrase[index])
