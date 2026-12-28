@@ -1,0 +1,9 @@
+Text to morse Code convertor: 
+1. convert the character to morse convertor into text to morse code convertor 
+i.e, it should be able to convert all the characters inside a text/string 
+every character morse code should be seperated by space 
+ex: hello
+.... . .-.. .-.. ---
+
+whenever you encounter a invalid character just print following message 
+Invalid character encountered: # .. 
