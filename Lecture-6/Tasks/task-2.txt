@@ -1,0 +1,13 @@
+version-1: 
+write a program which take morse code (single character) and prints its respective text / english character 
+sample input: 
+Enter morse code: ....
+
+sample output: 
+Character: h 
+
+sample input: 
+Enter morse code: . 
+
+sample output: 
+Character: e 
