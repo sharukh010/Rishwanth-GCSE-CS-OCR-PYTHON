@@ -1,0 +1,59 @@
+code: 
+number = int(input("Number: "))
+binary = "" 
+
+while number > 0: 
+    remainder = number % 2 
+    binary += str(remainder)
+    number //= 2 
+print(f"Binary: {binary[::-1]}")
+
+
+sample input: 
+10 
+
+Dry run: 
+number = 10 
+binary = "" 
+
+iteration-1: number = 10 
+condition: number > 0 
+result: 10 > 0 ? True 
+remainder = 10 % 2 = 0 
+binary += str(0) = "0" 
+        = ""+"0" = "0" 
+number = number // 2 = 10 // 2 = 5 
+completed 1st iteration.. 
+
+iteration-2: number = 5 
+condition: number > 0 
+result: 5 > 0 ? True 
+remainder = number % 2 = 5 % 2 = 1 
+binary = binary + str(1) = "0"+"1" = "01" 
+number = number // 2 = 5 // 2 = 2 
+completed 2nd iteration... 
+
+iteration-3: number = 2 
+condition: number > 0 
+result: 2 > 0 ? True 
+remainder= 2 % 2 = 0 
+binary = binary + "0" = "01"+"0" = "010" 
+number = 2 // 2 = 1 
+completed 3rd iteration 
+
+
+iteration-4: number = 1 
+condition: number > 0 
+result: 1 > 0? True 
+remainder = 1 % 2 = 1 
+binary = "010" + "1" + "0101" 
+number = 1//2 = 0 
+completed 4th iteration 
+
+iteration-5: number = 0 
+condition: number > 0 
+result: 0 > 0 ? False 
+out of the loop.. 
+
+reversing the binary string 
+binary: "1010" 
